@@ -1,0 +1,157 @@
+body, header, div, p, h1, h2, h3, h4 {
+   margin: 0;
+    padding: 0;
+    font-family: "Open Sans", "Arial", sans-serif;
+}
+h1, h2, h3, h4 {
+    font-family: 'Merriweather', "Times New Roman", serif;
+}
+header h1, header h2 {
+    color: white;
+}
+header h1 {
+    font-size: 48px;
+}
+header h2 {
+    font-size: 36px;
+}
+header span {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 24px;
+    width: 160px;
+    padding: 9px;
+    border: solid 1px white;
+}
+header span a:link, header span a:visited {
+    color: white;
+}
+
+header {
+	position: relative;
+	text-align: center;
+	background-color: black;
+}
+
+header img {
+	background-color: black;
+	opacity: 0.4;
+}
+
+.banner--title {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 10px;
+}
+
+article {
+	width: 100%;
+	display: grid;
+  	grid-template-columns: auto;
+  	grid-template-rows: auto;
+	gap: 20px;
+	place-items: center;
+}
+
+article div {
+	width: 90%;
+	justify-content: center;
+}
+
+.highlights {
+	display: grid;
+  	grid-template-columns: auto auto auto;
+  	grid-template-rows: auto auto;
+  	gap: 20px;
+}
+
+.highlights h2 {
+	width: 100%;
+	padding-bottom: 5px;
+	border-bottom: 2px solid black;
+	grid-column-start: 1;
+  	grid-column-end: 4;
+}
+
+.highlights--container {
+	width: 100%;
+	display: flex;
+}
+
+.highlights--media {
+	float: left;
+	margin-right: 10px;
+}
+
+.highlights--text {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	align-items: flex-start;
+	gap: 10px;
+}
+
+.highlights--button {
+	background-color: orange;
+	color: white;
+	padding: 5px;
+	margin-left: auto;
+}
+
+.mosaic {
+	display: grid;
+  	grid-template-columns: repeat(4, 285px);
+  	grid-template-rows: repeat(5, 190px);
+  	width: 100%;
+  	gap: 10px;
+}
+
+.mosaic--a {
+	grid-column: 1 / span 2;
+  	grid-row: 1 / span 2;   
+}
+.mosaic--b {
+	grid-column: 3 / span 3;
+  	grid-row: 1 / span 1; 
+}
+.mosaic--c {
+	grid-column: 3 / span 3;
+  	grid-row: 2 / span 2; 
+}
+.mosaic--d {
+	grid-column: 4 / span 4;
+  	grid-row: 1 / span 2; 
+}
+.mosaic--e {
+	grid-column: 1 / span 1;
+  	grid-row: 3 / span 4; 
+}
+.mosaic--f {
+	grid-column: 2 / span 2;
+  	grid-row: 3 / span 3; 
+}
+.mosaic--g {
+	grid-column: 3 / span 3;
+  	grid-row: 3 / span 3; 
+}
+.mosaic--h {
+	grid-column: 4 / span 4;
+  	grid-row: 3 / span 4; 
+}
+.mosaic--i {
+	grid-column: 1 / span 1;
+  	grid-row: 5 / span 5; 
+}
+.mosaic--j {
+	grid-column: 2 / span 3;
+  	grid-row: 4 / span 5; 
+}
+.mosaic--k {
+	grid-column: 4 / span 4;
+  	grid-row: 5 / span 5; 
+}
